@@ -29,7 +29,7 @@ http:
     dashboard:
       loadBalancer:
         servers:
-          - url: "http://web-app:8080"   # example dashboard → reuse myapp
+          - url: "http://web-app:8080" 
 
     api:
       loadBalancer:
